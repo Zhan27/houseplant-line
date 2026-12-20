@@ -1,7 +1,8 @@
-"""Writes one line to /output/entry.txt."""
+"""One line from a houseplant that has given up: writes it to /output/entry.txt."""
 from pathlib import Path
 
-LINE = "I've stopped leaning toward the light — at this point the watering schedule is just a rumor we both pretend to believe."
+LINE = "I've stopped leaning toward the light; the watering schedule is just a rumor we both pretend to believe now."
+
 
 def main():
     out = Path("/output")
@@ -12,6 +13,7 @@ def main():
         out.mkdir(parents=True, exist_ok=True)
     (out / "entry.txt").write_text(LINE + "\n")
     print(LINE)
+
 
 if __name__ == "__main__":
     main()
